@@ -73,13 +73,11 @@ In a terminal where the ROS workspace and Python environment are sourced:
 ```bash
 cd PeerJ_HBAR_code/SAC
 bash run_train_fixed.sh
-bash run_train_random_curriculum.sh
 bash run_train_dynamic_fixed.sh
 ```
 
 The first command trains the fixed start and fixed goal experiment. The second
-trains the random goal experiment with curriculum learning. The third starts
-dynamic obstacle training from the static fixed-goal checkpoint. The scripts
+starts dynamic obstacle training from the static fixed-goal checkpoint. The scripts
 write checkpoints under `SAC/pytorch_models/` or
 `SAC/pytorch_models_dynamic/`; these paths are ignored by version control.
 
