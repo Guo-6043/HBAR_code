@@ -7,11 +7,11 @@ catkin_ws/src/CMakeLists.txt
 *.pyc
 
 # Training and evaluation outputs
-SAC/logs/
-SAC/results/
-SAC/runs/
-SAC/pytorch_models/
-SAC/pytorch_models_dynamic/
+HBAR-SAC/logs/
+HBAR-SAC/results/
+HBAR-SAC/runs/
+HBAR-SAC/pytorch_models/
+HBAR-SAC/pytorch_models_dynamic/
 *.pth
 *.pt
 *.ckpt

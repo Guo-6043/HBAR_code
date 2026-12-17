@@ -25,7 +25,7 @@ the evaluation results.
 
 - Ubuntu with ROS Noetic and Gazebo Classic
 - Python 3 with PyTorch, NumPy, SciPy, `numpy-quaternion`, TensorBoard, and
-  `tqdm` (see `SAC/requirements.txt`)
+  `tqdm` (see `HBAR-SAC/requirements.txt`)
 - ROS packages `gazebo_ros`, `gazebo_plugins`, `xacro`,
   `robot_state_publisher`, and `joint_state_publisher`
 
@@ -34,7 +34,7 @@ the included workspace:
 
 ```bash
 cd PeerJ_HBAR_code
-python3 -m pip install -r SAC/requirements.txt
+python3 -m pip install -r HBAR-SAC/requirements.txt
 cd catkin_ws
 source /opt/ros/noetic/setup.bash
 catkin_make
@@ -71,15 +71,15 @@ obstacles and their trajectories are defined at the bottom of
 In a terminal where the ROS workspace and Python environment are sourced:
 
 ```bash
-cd PeerJ_HBAR_code/SAC
+cd PeerJ_HBAR_code/HBAR-SAC
 bash run_train_fixed.sh
 bash run_train_dynamic_fixed.sh
 ```
 
 The first command trains the fixed start and fixed goal experiment. The second
 starts dynamic obstacle training from the static fixed-goal checkpoint. The scripts
-write checkpoints under `SAC/pytorch_models/` or
-`SAC/pytorch_models_dynamic/`; these paths are ignored by version control.
+write checkpoints under `HBAR-SAC/pytorch_models/` or
+`HBAR-SAC/pytorch_models_dynamic/`; these paths are ignored by version control.
 
 To run the Python entry points directly, use the corresponding files
 `train_velodyne_sac.py` and `train_dynamic_velodyne_sac.py`.
@@ -87,10 +87,10 @@ To run the Python entry points directly, use the corresponding files
 ## Evaluate One SAC Checkpoint
 
 Keep the appropriate launch file running and execute the test entry point from
-the SAC directory:
+the HBAR-SAC directory:
 
 ```bash
-cd PeerJ_HBAR_code/SAC
+cd PeerJ_HBAR_code/HBAR-SAC
 python3 test_sac.py \
   --model_dir ./pytorch_models/fixed \
   --prefix SAC_velodyne_fixed_best \
@@ -117,7 +117,7 @@ license and copyright notice in its local `LICENSE` file. The files under
 `catkin_ws/src/velodyne_simulator/` retain the upstream Velodyne BSD license
 and copyright notices.
 
-The SAC Python implementation under `SAC/` is original research code supplied
+The SAC Python implementation under `HBAR-SAC/` is original research code supplied
 for review and reproduction. No open-source license is granted for that
 directory; copying, modifying, or redistributing it requires the copyright
 holder's permission. The Gazebo fire hydrant and cardboard box model files are
