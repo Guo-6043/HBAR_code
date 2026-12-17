@@ -1,0 +1,31 @@
+# SAC机器人导航系统依赖包
+
+# 深度学习框架
+torch>=1.9.0
+torchvision>=0.10.0
+
+# 科学计算
+numpy>=1.19.0
+scipy>=1.5.0
+
+# 可视化和监控
+tensorboard>=2.5.0
+matplotlib>=3.3.0
+
+# ROS相关（如果使用ROS，需要通过apt安装）
+# rospy
+# sensor-msgs
+# geometry-msgs
+# nav-msgs
+# gazebo-msgs
+
+# 四元数计算
+numpy-quaternion>=2020.5.11.13.33.35
+
+# 其他工具
+tqdm>=4.60.0
+
+# 开发工具（可选）
+# jupyter
+# ipython
+

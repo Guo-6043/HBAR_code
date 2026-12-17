@@ -1,0 +1,24 @@
+# ROS and Python build products
+catkin_ws/build/
+catkin_ws/devel/
+catkin_ws/install/
+catkin_ws/src/CMakeLists.txt
+**/__pycache__/
+*.pyc
+
+# Training and evaluation outputs
+SAC/logs/
+SAC/results/
+SAC/runs/
+SAC/pytorch_models/
+SAC/pytorch_models_dynamic/
+*.pth
+*.pt
+*.ckpt
+*.npy
+*.csv
+
+# Local tooling
+.vscode/
+.idea/
+*.swp

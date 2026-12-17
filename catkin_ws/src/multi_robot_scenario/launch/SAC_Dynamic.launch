@@ -1,0 +1,22 @@
+<launch>
+  <arg name="gui" default="true"/>
+  <arg name="robot_position" default="-x 4.0 -y 4.0 -z 0.01"/>
+  <env name="GAZEBO_MODEL_PATH" value="$(find multi_robot_scenario)/models:$(optenv GAZEBO_MODEL_PATH)"/>
+
+  <include file="$(find gazebo_ros)/launch/empty_world.launch">
+    <arg name="world_name" value="$(find multi_robot_scenario)/launch/SAC_dynamic.world"/>
+    <arg name="paused" value="false"/>
+    <arg name="use_sim_time" value="true"/>
+    <arg name="gui" value="$(arg gui)"/>
+    <arg name="headless" value="false"/>
+    <arg name="debug" value="false"/>
+  </include>
+
+  <include file="$(find multi_robot_scenario)/launch/pioneer3dx.gazebo.launch">
+    <arg name="robot_name" value="p3dx"/>
+    <arg name="robot_position" value="$(arg robot_position)"/>
+  </include>
+
+  <node pkg="multi_robot_scenario" type="dynamic_obstacle_controller.py"
+        name="dynamic_obstacle_controller" output="screen"/>
+</launch>
