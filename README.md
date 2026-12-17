@@ -6,10 +6,6 @@ the SAC implementation, the HARF reward shaping, entropy clipping, hierarchical
 replay buffer, static and dynamic environments, and the Velodyne simulation
 plugin used by the robot model.
 
-Before submission, replace the placeholder maintainer entry in
-`catkin_ws/src/multi_robot_scenario/package.xml` with the submitting author's
-name and email.
-
 The repository includes the training logs and static/dynamic test result
 spreadsheets under `log/`. It does not include trained weights, replay buffers,
 or TensorBoard event files. The SAC loader expects the six files produced by
