@@ -1,4 +1,4 @@
-# SAC Navigation Reproduction Code
+# HBAR-SAC Navigation Reproduction Code
 
 This directory contains the code and Gazebo resources needed to reproduce the
 SAC navigation experiments described in the accompanying manuscript. It keeps
